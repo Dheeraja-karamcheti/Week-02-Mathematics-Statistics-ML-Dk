@@ -1,0 +1,40 @@
+WEEK 02 — STUDY-TIME STATISTICS
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks:  [42, 48, 55, 62, 68, 74, 81, 88]
+
+Descriptive statistics for study hours:
+  mean: 2.8125
+  median: 2.7500
+  population_variance: 1.5586
+  sample_variance: 1.7812
+  population_std: 1.2484
+  sample_std: 1.3346
+
+Paired observations:
+  dot product (hours · marks): 1606.0000
+  population covariance: 18.6406
+  Pearson correlation: 0.9950
+  small-vector dot product [1,2,3] · [4,5,6]: 32.0000
+
+Gradient descent (1000 iterations; standardized x and y):
+  learning rate 0.01: final MSE = 0.00998054
+  learning rate 0.1: final MSE = 0.00998054
+
+Outlier experiment (replace 5.0 with 25.0):
+  mean: 2.8125 -> 5.3125
+  median: 2.7500 -> 2.7500
+  population variance: 1.5586 -> 56.2461
+
+Constant-vector test:
+  vector: [5, 5, 5, 5, 5, 5, 5, 5]
+  standard deviation: 0.0000
+  correlation with quiz marks: None
+
+Interpretation:
+  The synthetic data show a strong positive association between study hours and quiz marks.
+  Correlation describes association; it does not prove that study time caused higher marks.
+  The outlier pulls the mean upward and greatly increases variance, while the median is unchanged.
+  Both learning rates reduce loss; 0.1 converges faster than 0.01 in this example.
+  Correlation is undefined for a constant vector because its standard deviation is zero.
+
+Variance convention: population variance/std use ddof=0; sample variance/std use ddof=1.
